@@ -35,7 +35,7 @@ Key Skills:
 - CASE statements
 - Window functions
 
-"View SQL Project" (PASTE-YOUR-SQL-REPOSITORY-LINK-HERE)
+"View SQL Project" (https://github.com/kabirat24/retail-sales-analysis-sql.git)
 
 About Me
 
